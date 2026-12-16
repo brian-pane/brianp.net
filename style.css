@@ -1,0 +1,23 @@
+body {
+    color: #444444;
+    font-family: -apple-system, Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-weight: 300;
+    margin: auto;
+    max-width: 80%;
+    padding: 10px;
+}
+
+a {
+    color: #444444;
+    font-weight: 400;
+}
+
+h1, h2, h3, h4 {
+    color: rgb(78, 121, 167);
+    font-weight: normal;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #808080;
+}
